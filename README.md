@@ -16,8 +16,3 @@
   <img src="https://github-stats.rasyidanaf.com/api/profile?username=0xrsydn&amp;theme=rasyidanaf-light" alt="0xrsydn GitHub and Forgejo activity" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats.rasyidanaf.com/api/forgejo-heatmap?username=0xrsydn&amp;theme=rasyidanaf-light" />
-  <img src="https://github-stats.rasyidanaf.com/api/forgejo-heatmap?username=0xrsydn&amp;theme=rasyidanaf-light" alt="0xrsydn Forgejo contributions" />
-</picture>
-
